@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Birthday Invitation Card</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 500px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        h1 {
+            color: #ff6f61;
+            margin-bottom: 15px;
+        }
+        p {
+            font-size: 1.1em;
+            color: #333;
+            line-height: 1.6;
+        }
+        .footer {
+            margin-top: 20px;
+            font-style: italic;
+            color: #555;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🎉 Birthday Invitation 🎉</h1>
+        <p>
+            I’m sending you heartfelt wishes for my birthday.<br>
+            My day is cozy, like a cat curled up on your lap.<br>
+            I’m lucky to have you as my friend, and today is truly special.<br>
+            Birthdays remind us how joyful life can be — you are my sunshine.<br>
+            Wish me a happy birthday to fill my life with light.
+        </p>
+        <div class="footer">
+            You are warmly welcomed 💖
+        </div>
+    </div>
+</body>
+</html>
